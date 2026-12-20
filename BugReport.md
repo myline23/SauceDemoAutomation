@@ -1,4 +1,4 @@
-# BUG-001: Checkout allows order completion with an empty cart
+# BUG 1: Checkout allows order completion with an empty cart
 
 **Environment:** https://www.saucedemo.com/  
 **User:** standard_user  
@@ -15,8 +15,10 @@
 4. Fill in the required fields and click **Continue**.
 5. Click **Finish**.
 
-### Expected Result
-The user should not be able to complete checkout with an empty cart.
-
 ### Actual Result
+
 Checkout completes successfully and displays "Thank you for your order!" despite having no products in the cart.
+
+### Expected Result
+
+The user should not be able to complete checkout with an empty cart, assuming that at least one product is required to place an order.
